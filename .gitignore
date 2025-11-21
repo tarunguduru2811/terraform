@@ -1,0 +1,13 @@
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Ignore Terraform local directories
+local_state/.terraform/
+local_state/terraform/
+remote_state/.terraform/
+remote_state/terraform/
+
+# Optional: override if needed
+# !somefile.tf
+
